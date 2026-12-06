@@ -8,13 +8,13 @@ This project compares a sequential dispatch baseline with a mixed-integer linear
 
 ## Run the notebook
 
-In Colab, select **Runtime → Run all**. The notebook reads the five required CSVs from this repository on GitHub and writes fresh outputs under `results/` in the Colab session.
+Open the notebook with the **Open in Colab** button above, then select **Runtime → Run all**. The notebook downloads the five required CSVs from the public mirror linked below and writes fresh outputs under `results/` in the Colab session. No Drive mount, Kaggle account, or manual upload is needed.
 
-To run locally, clone the repository, install the dependencies with `python -m pip install -r requirements.txt jupyterlab`, then run `jupyter lab` from the repository root. Open [the routing notebook](ISOM839_Olist_Routing_Milestone.ipynb) and run all cells. The notebook uses the local `data/` directory when the CSVs are present.
+To run locally, clone the repository, install the dependencies with `python -m pip install -r requirements.txt jupyterlab`, then run `jupyter lab` from the repository root. Open [the routing notebook](ISOM839_Olist_Routing_Milestone.ipynb) and run all cells. The notebook uses the same public mirror locally. For offline use, place copies of the five CSVs in a local `data/` directory before running.
 
 ## Data
 
-[data/](data/) contains the nine tables from the [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). The notebook uses orders, customers, order items, products, and geolocation. Geolocation was retrieved from a [GitHub mirror](https://github.com/tunguyenn99/ecommerce-data-modeling/blob/63401c2739ae42dd9bbfa7e20227fe7b7de725a3/dataset/olist_geolocation_dataset.csv).
+The project uses orders, customers, order items, products, and geolocation from the Olist Brazilian E-Commerce Public Dataset. The notebook reads these CSVs from a GitHub mirror pinned to a specific commit. [Original dataset on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) · [Pinned CSV mirror](https://github.com/tunguyenn99/ecommerce-data-modeling/tree/63401c2739ae42dd9bbfa7e20227fe7b7de725a3/dataset)
 
 ## Milestone outputs
 

@@ -1,0 +1,4 @@
+matplotlib
+numpy
+pandas
+scipy>=1.9

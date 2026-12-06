@@ -1,0 +1,3 @@
+plan,vans,estimated_km,estimated_cost_brl
+Sequential baseline,2,95.44422730823133,280.8884546164627
+MILP optimized,2,35.684133645044355,161.3682672900887

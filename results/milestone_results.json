@@ -1,0 +1,42 @@
+{
+  "city": "sao paulo",
+  "date": "2017-11-28",
+  "n_customers": 20,
+  "status": 0,
+  "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "mip_gap": 0.02340827940514184,
+  "baseline_cost_brl": 280.8884546164627,
+  "optimized_cost_brl": 161.3682672900887,
+  "savings_brl": 119.52018732637399,
+  "savings_pct": 42.5507653881937,
+  "routes": [
+    [
+      0,
+      1,
+      18,
+      15,
+      20,
+      11,
+      8,
+      13,
+      12,
+      3,
+      0
+    ],
+    [
+      0,
+      2,
+      9,
+      14,
+      7,
+      10,
+      16,
+      17,
+      19,
+      6,
+      5,
+      4,
+      0
+    ]
+  ]
+}
